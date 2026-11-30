@@ -8,6 +8,8 @@
 <style>
     /* Written here because styles.css is built only from the classes already in use. */
     .zi { cursor: pointer; border-radius: 0.2em; }
+    /* Chinese text is larger than the English beside it. */
+    .zh { font-size: 1.35em; line-height: 1.8; }
     .zi[data-on] { background: #7f1d1d; color: #fff; }
     #play {
         position: fixed; right: 1rem; bottom: 1rem; width: 3.5rem; height: 3.5rem;
@@ -62,6 +64,14 @@
                     return char;
                 });
                 if (last < text.length) fragment.appendChild(document.createTextNode(text.slice(last)));
+                // In the text, the whole Chinese run is enlarged, punctuation included.
+                // The title is already large.
+                if (!node.parentNode.closest('#post-head')) {
+                    var run = document.createElement('span');
+                    run.className = 'zh';
+                    run.appendChild(fragment);
+                    fragment = run;
+                }
                 node.parentNode.replaceChild(fragment, node);
             });
             return spans;
