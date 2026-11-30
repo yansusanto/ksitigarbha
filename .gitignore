@@ -1,3 +1,8 @@
 node_modules
 .netlify
 .DS_Store
+.tts
+__pycache__
+.env
+# Served from the Cloudflare R2 bucket "sutra"
+src/audio/*.mp3

@@ -5,6 +5,7 @@ title: 見聞利益品第十二
 description: Chapter 12 — Benefits From Seeing And Hearing Ksitigarbha
 featuredImg: 12
 date: 2021-02-12
+audio: chapter-12
 ---
 
 爾時世尊，從頂門上，放百千萬億大毫相光，所謂：白毫相光、大白毫相光、瑞毫相光、大瑞毫相光、玉毫相光、大玉毫相光、紫毫相光、大紫毫相光、青毫相光、大青毫相光、碧毫相光、大碧毫相光、紅毫相光、大紅毫相光、綠毫相光、大綠毫相光、金毫相光、大金毫相光、慶雲毫相光、大慶雲毫相光、千輪毫光、大千輪毫光、寶輪毫光、大寶輪毫光、日輪毫光、大日輪毫光、月輪毫光、大月輪毫光、宮殿毫光、大宮殿毫光、海雲毫光、大海雲毫光。
@@ -19,7 +20,7 @@ And the Buddha again emitted wonderfully subtle sounds and informed all beings, 
 
 At that time, there was a great Bodhisattva, Mahasattva, named Avalokiteshvara. He rose from his seat, then knelt down, placed his hands together and said, “World Honored One, Bodhisattva Ksitigarbha, Mahasattva, has a merciful and benevolent heart. He pities the suffering and incarnate himself into billions of different forms to cultivate all beings. All his merits and unimaginable divine power I have heard from the mouths of the World Honored One and limitless Buddhas. Even all the Buddhas now and in the future cannot extol all of Ksitigarbha’s merits. And now, you again want to tell all beings and praise him for all his merits. World Honored One, please speak of the inconceivable divine power of Ksitigarbha. Then allow the gods, dragons and the others to obtain benefits and merits.”
 
-佛告觀世音菩薩：「汝於娑婆世界有大因緣。若天若龍、若男若女、若神若鬼、乃至六道罪苦眾生，聞汝名者、見汝形者、戀慕汝者、讚歎汝者。是諸眾生，於無上道，必不退轉。常生人天，具受妙樂。因果將熟，遇佛受記。汝今具大慈悲，憐愍眾生，及天龍八部，聽吾宣說地藏菩薩不思議利益之事。汝當諦聽，吾今說之。」
+佛告觀世音菩薩：「汝於娑婆世界有大因緣。若天若龍、若男若女、若神若鬼、乃至六道罪苦眾生，聞汝名者、見汝形者、戀慕汝者、讚歎汝者。是諸眾生，於無上道，必不退轉。常生人天，具受妙樂。因果將熟，遇佛授記。汝今具大慈悲，憐愍眾生，及天龍八部，聽吾宣說地藏菩薩不思議利益之事。汝當諦聽，吾今說之。」
 
 The Buddha told the Bodhisattva Avalokiteshvara, “You have a close relationship with the Saha world. If heavenly beings, dragons, men, women, gods, ghosts or all beings suffering from their crimes in the six levels hear your name, see your image, adore you and praise you, they will never regress from the Dharma, and they will always be born in heaven or a human world and enjoy happiness. When their good fruit ripens, they will encounter Buddhas and be prophesied as a future Buddha. Now, having mercy and a kind heart for all heavenly beings, dragons and the others, you come here to listen to my explanation of the inconceivable benefits of the Bodhisattva Ksitigarbha. You should listen to me carefully. I shall explain this to you.”
 
@@ -35,7 +36,7 @@ The Buddha told Bodhisattva Avalokiteshvara, “Now and in the future worlds, wh
 
 Moreover, Avalokiteshvara, now and in the future, if those beings in the six levels who are about to die can hear the name of the Bodhisattva Ksitigarbha deep in their ears, they will not go through the pain of the three evil levels. If, for example, one sells the house, treasures, possessions and clothing which belong to this person who is about to die, and uses the money to paint or carve an image of Ksitigarbha – or the sick person himself hears or sees that a relative on his behalf has sold his properties to paint or carve a statue of Bodhisattva Kistigarbha for him. If this person’s karma retribution is to suffer a serious illness, then by inheriting these merits, he will recover from illness soon and will live longer. What if this person’s karmic retribution is to fall into the evil levels? By inheriting the merits, his crimes and karma will be eliminated. After he dies he will ascend to heaven and enjoy wonderful happiness. All other crimes will also be eliminated.
 
-復次觀世音菩薩! 若未來世，有男子女人，或乳哺時、或三歲、五歲、十歲以下，亡失父母，乃及亡失兄弟姐妹，是人年既長大，思憶父母及諸眷屬，不知落在何趣、生何世界、生何天中？是人若能塑畫地藏菩薩形像，乃至聞名，一瞻一禮，一日至七日，莫退初心，聞名見形，瞻禮供養。是人眷屬，假因業故，墮惡趣者，計當劫數，承斯男女，兄弟姊妹，塑畫地藏形像，瞻禮功德，尋即解脫，生人天中，受勝妙樂。是人眷屬，如有福力，已生人天，受勝妙樂者，即承斯功德，轉增聖因，受無量樂。
+復次觀世音菩薩! 若未來世，有男子女人，或乳哺時、或三歲、五歲、十歲已下，亡失父母，乃及亡失兄弟姊妹，是人年既長大，思憶父母及諸眷屬，不知落在何趣、生何世界、生何天中？是人若能塑畫地藏菩薩形像，乃至聞名，一瞻一禮，一日至七日，莫退初心，聞名見形，瞻禮供養。是人眷屬，假因業故，墮惡趣者，計當劫數，承斯男女，兄弟姊妹，塑畫地藏形像，瞻禮功德，尋即解脫，生人天中，受勝妙樂。是人眷屬，如有福力，已生人天，受勝妙樂者，即承斯功德，轉增聖因，受無量樂。
 
 Moreover, Avalokiteshvara, in the future, if there is a man or woman whose parents, or brothers or sisters die; or if when a person was young, was separated from his or her parents or relatives and wonders where they are or to which heaven they have gone; if they can carve or paint an image of the Bodhisattva Ksitigarbha, or can respect or worship him continuously for seven days, constantly and attentively hearing his name and worshipping, then the accumulated merits will allow this person’s relatives to be relieved from suffering soon, even though this person’s relatives should fall into the evil level for many aeons, and suffer pain because of their karma. The person’s relatives can be reborn in heaven, where they will enjoy wonderful bliss. If the relatives by their own merits have ascended to heaven they will possess Buddha’s wisdom and have endless happiness. If a person can bow and kneel to the image of Ksitigarbha with an attentive heart for twenty one days, and recite his name ten thousand times, the Bodhisattva will appear and tell the person where his relatives have gone. Or, in his dream, he will see the Bodhisattva show great divine power and personally lead him to every world to meet his relatives.”
 
@@ -51,11 +52,11 @@ Moreover, Bodhisattva Avalokiteshvara, in the future, when any good man or good 
 
 Moreover, Avalokiteshvara, in the future, when any good man or good woman who make millions of wishes, as long as he or she takes refuge in worships respectfully, offers and praises the image of Bodhisattva Ksitigarbha, then all wishes and goals can be realized. If he or she makes a vow for Bodhisattva Ksitigarbha to show his great mercy and protect and guard him or her forever, and dreams that Bodhisattva touches his or her head marking a mark, then he or she will finally be a Buddha.
 
-復次觀世音菩薩! 若未來世，善男子善女人，於大乘經典，深生珍重，發不思議心，欲讀欲誦。縱遇明師教視令熟，旋得旋忘，動經年月，不能讀誦。是善男子等，有宿業障，未得消除，故於大乘經典，無讀誦性。如是之人，聞地藏菩薩名、見地藏菩薩像，具以本心恭敬陳白，更以香華、衣服、飲食、一切玩具，供養菩薩。以淨水一盞，經一日一夜安菩薩前，然後合掌請服，回首向南。臨入口時，至心鄭重，服水既畢，慎五辛酒肉，邪婬妄語，及諸殺害，一七日或三七日。是善男子善女人，於睡夢中，具見地藏菩薩現無邊身，於是人處，授灌頂水。其人夢覺，即獲聰明，應是經典，一歷耳根，即當永記，更不忘失一句一偈。
+復次觀世音菩薩! 若未來世，善男子善女人，於大乘經典，深生珍重，發不思議心，欲讀欲誦。縱遇明師教示令熟，旋得旋忘，動經年月，不能讀誦。是善男子等，有宿業障，未得消除，故於大乘經典，無讀誦性。如是之人，聞地藏菩薩名、見地藏菩薩像，具以本心恭敬陳白，更以香華、衣服、飲食、一切玩具，供養菩薩。以淨水一盞，經一日一夜安菩薩前，然後合掌請服，迴首向南。臨入口時，至心鄭重，服水既畢，慎五辛酒肉，邪淫妄語，及諸殺害，一七日或三七日。是善男子善女人，於睡夢中，具見地藏菩薩現無邊身，於是人處，授灌頂水。其人夢覺，即獲聰明，應是經典，一歷耳根，即當永記，更不忘失一句一偈。
 
 Moreover, Bodhisattva Avalokiteshvara, in the future, what if a good man or good woman cherishes and reverently reads Mahayana sutras and raises a sincere heart in reading sutras, but even though he or she meets a good teacher, soon forgets the contents of the sutra and cannot read or recite it? This is because this person has karmic obstructions from a former life. This person should tell the Bodhisattva reverently when they hear his name or see his face that they are unable to remember or read the Mahayana sutra. And they should offer flowers, clothing, food or even playthings to the Bodhisattva, prepare a glass of clean water, place it in front of Bodhisattva’s image for one day and night, then place both hands together, ask to drink the water, face the south, and with a sincere and respectful heart, drink the water. After that, be careful not to drink wine, eat meat and the five pungent plants. Do not be licentious, use false speech or kill living creatures. After seven or twenty one days, this good man or good woman will see Bodhisattva Ksitigarbha show his limitless body in their dream. Ksitigarbha will himself anoint their head with water. This person will then be intelligent when he or she awakes. Any sutra he or she hears will be remembered forever; not a single word or sentence will be forgotten.
 
-復次觀世音菩薩! 若未來世，有諸人等，衣食不足，求者乖願、或多病疾、或多凶衰、家宅不安、眷屬分散、或諸橫事，多來忤身，睡夢之間，多有驚怖。如是人等，聞地藏名、見地藏形，至心恭敬，念滿萬遍。是諸不如意事，漸漸消滅，即得安樂、衣食豐益，乃至於睡夢中，悉皆安樂。
+復次觀世音菩薩! 若未來世，有諸人等，衣食不足，求者乖願、或多病疾、或多凶衰、家宅不安、眷屬分散、或諸橫事，多來忤身，睡夢之間，多有驚怖。如是人等，聞地藏名、見地藏形，至心恭敬，念滿萬遍。是諸不如意事，漸漸消滅，即得安樂、衣食豐溢，乃至於睡夢中，悉皆安樂。
 
 Furthermore, Bodhisattva Avalokiteshvara, in the future, anyone who lacks food or clothing, who cannot obtain the thing he or she wants, who usually falls sick, who always meets evil, whose family is disturbed, who loses his or her relatives, who is often hit by a misfortune or who is terrified in their dreams, they will be gradually removed from those unpleasant things. If they have a reverent and sincere heart when reciting Bodhisattva’s name ten thousand times, or while hearing Kistigarbha’s name or seeing his image, they will also obtain peace, happiness and wealth – even in their dreams.
 
@@ -107,7 +108,7 @@ Anyone who raises his heart to read the sutra hoping to save all beings, althoug
 
 Offerings of fragrant flowers, clothing, food or any playthings to Ksitigarbha; preparing clean water before the Mahasattva, then to drink after a day and a night.
 
-發殷重心慎五辛，酒肉邪婬及妄語，三七日內勿殺害，
+發殷重心慎五辛，酒肉邪淫及妄語，三七日內勿殺害，
 
 Be careful to avoid the five pungent plants, not to drink wine, eat meat or be licentious, not to kill living beings for twenty one days.
 
@@ -127,7 +128,7 @@ Those beings who are poor or sick, a family whose fortune is declining, the peop
 
 Sincerely worship Ksitigarbha’s image, all evil things can be eliminated. Even dreams can be peaceful, clothes and food will be opulent, Gods and ghosts will protect them.
 
-欲入山林及渡海，毒惡禽獸及惡人，惡神惡鬼并惡風，一切諸難諸苦惱。
+欲入山林及渡海，毒惡禽獸及惡人，惡神惡鬼並惡風，一切諸難諸苦惱。
 
 Anyone who enters the forest or crosses the ocean, afraid of ferocious animals and evil people, all such disaster and distress.
 

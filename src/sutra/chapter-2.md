@@ -5,13 +5,14 @@ title: 分身集會品第二
 description: Chapter 2 — Ksitigarbha Incarnated In The Assembly
 featuredImg: 2
 date: 2021-02-02
+audio: chapter-2
 ---
 
 爾時百千萬億不可思、不可議、不可量、不可說無量阿僧祇世界，所有地獄處，分身地藏菩薩，俱來集在忉利天宮。以如來神力故，各以方面，與諸得解脫從業道出者，亦各有千萬億那由他數，共持香華，來供養佛。
 
 At that time, millions of divinely incarnated forms of Ksitigarbha from inconceivable, uncountable and unutterable worlds and hells came together to Trayastrimsa Heaven Palace. Buddha used his divine power to lead all Bodhisattvas from all worlds, and all those beings released from the hells to come here. Everybody brought flowers to Buddha.
 
-彼諸同來等輩，皆因地藏菩薩教化，永不退轉於阿耨多羅三藐三菩提。是諸眾等，久遠劫來，流浪生死，六道受苦，暫無休息。以地藏菩薩廣大慈悲，深誓願故，各獲果證。既至忉利，心懷踴躍，瞻仰如來，目不暫捨。
+彼諸同來等輩，皆因地藏菩薩教化，永不退轉於阿耨多羅三藐三菩提。是諸眾等，久遠劫來，流浪生死，六道受苦，暫無休息。以地藏菩薩廣大慈悲，深誓願故，各獲果證。既至忉利，心懷踊躍，瞻仰如來，目不暫捨。
 
 These multitudes were those beings whom Bodhisattva Ksitigarbha had instructed, and who would never regress from Buddha’s wisdom. For many aeons, they have floated throughout life and death, suffering in the six levels, with no time to rest. Because of Bodhisattva Ksitigarbha’s benevolence and compassion, and his great vow, all had attained a certain level of spiritual development. They came happily to Trayastrimsa and reverently gazed at Buddha.
 
@@ -23,7 +24,7 @@ At that time, World Honored One stretched out his golden arms and touched all th
 
 Since such beings have many distinct characters, I always incarnate myself to deliver them from pain and suffering. In order to help them, I incarnate myself in the mountain, forest, stream, plain, river, pond, fountain or well. I show myself not only in the image of Buddha but also in the image of man, woman, heavenly being, dragon, ghost or god. In order to benefit them, I also show myself as an emperor king, Brahma King, Wheel-Turning King, layman, country’s king, prime minister, government official, monk, nun, Sound-Hearer, Arhan, Pratyeka Buddha or Bodhisattva.”
 
-汝觀吾累劫勤苦，度脫如是等難化剛強罪苦眾生。其有未調伏者，隨業報應。若墮惡趣，受大苦時，汝當憶念吾在忉利天宮，殷懃付囑。令娑婆世界，至彌勒出世已來眾生，悉使解脫，永離諸苦，遇佛授記。」
+汝觀吾累劫勤苦，度脫如是等難化剛強罪苦眾生。其有未調伏者，隨業報應。若墮惡趣，受大苦時，汝當憶念吾在忉利天宮，慇懃付囑。令娑婆世界，至彌勒出世已來眾生，悉使解脫，永離諸苦，遇佛授記。」
 
 You, Ksitigarbha, have observed that I have diligently worked for a long time to release hard and obstinate suffering criminal beings. As for those who have not improved, if they fall into evil or suffer from past karma retribution, you should remember what I gently taught and repeated to you in Trayastrimsa Heaven Palace – that is, to release all those beings in the Saha World, until the coming of Maitreya, from suffering forever; and to encounter Buddhas and receive the Dharma.”
 

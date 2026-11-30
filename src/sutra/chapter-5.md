@@ -5,6 +5,7 @@ title: 地獄名號品第五
 description: Chapter 5 — Names of The Hells
 featuredImg: 5
 date: 2021-02-05
+audio: chapter-5
 ---
 
 爾時普賢菩薩摩訶薩白地藏菩薩言：「仁者，願為天龍四眾，及未來現在一切眾生，說娑婆世界，及閻浮提罪苦眾生，所受報處，地獄名號，及惡報等事，使未來世末法眾生，知是果報。」
@@ -15,7 +16,7 @@ At that time, Bodhisattva Samantabhadra, Mahasattva, said to Bodhisattva Ksitiga
 
 Bodhisattva Ksitigarbha answered, “Merciful One, now, receiving Buddha’s divine power and the Mahasattva’s power, I will explain in general the names of the hells and situations of the retributions. Merciful One, east of this world there is a dark Iron-Fence Mountain. This mountain is black and deep and has neither sunlight nor moonlight.
 
-有大地獄，號極無間，又有地獄，名大阿鼻。復有地獄，名曰四角；復有地獄，名曰飛刀；復有地獄，名曰火箭；復有地獄，名曰夾山；復有地獄，名曰通槍；復有地獄，名曰鐵車；復有地獄，名曰鐵床；復有地獄，名曰鐵牛；復有地獄，名曰鐵衣；復有地獄，名曰千刃；復有地獄，名曰鐵驢；復有地獄，名曰烊銅；復有地獄，名曰抱柱；復有地獄，名曰流火；復有地獄，名曰耕舌；復有地獄，名曰剉首；復有地獄，名曰燒腳；復有地獄，名曰啗眼；復有地獄，名曰鐵丸；復有地獄，名曰諍論；復有地獄，名曰鐵鈇；復有地獄，名曰多瞋。
+有大地獄，號極無間，又有地獄，名大阿鼻。復有地獄，名曰四角；復有地獄，名曰飛刀；復有地獄，名曰火箭；復有地獄，名曰夾山；復有地獄，名曰通槍；復有地獄，名曰鐵車；復有地獄，名曰鐵床；復有地獄，名曰鐵牛；復有地獄，名曰鐵衣；復有地獄，名曰千刃；復有地獄，名曰鐵驢；復有地獄，名曰洋銅；復有地獄，名曰抱柱；復有地獄，名曰流火；復有地獄，名曰耕舌；復有地獄，名曰剉首；復有地獄，名曰燒腳；復有地獄，名曰啗眼；復有地獄，名曰鐵丸；復有地獄，名曰諍論；復有地獄，名曰鐵鈇；復有地獄，名曰多瞋。
 
 Within the mountain there is a large hell called Infinite Hell. In this Infinite Hell is another hell named Great Arbi. In this Great Arbi Hell, there are many small hells as follows:
 
@@ -41,7 +42,7 @@ Bodhisattva Samantabhadra answered, “For a long time, I have known of the retr
 
 Bodhisattva Ksitigarbha said, “Merciful One, the following are the retributions of hells:
 
-或有地獄，取罪人舌，使牛耕之。或有地獄取罪人心，夜叉食之。或有地獄，鑊湯盛沸，煮罪人身。或有地獄，赤燒銅柱，使罪人抱。或有地獄，使諸火燒，趁及罪人。或有地獄，一向寒冰。或有地獄，無限糞尿。或有地獄，純飛鈒鑗。或有地獄，多攢火槍。或有地獄，唯撞胸背。或有地獄，但燒手足。或有地獄，盤繳鐵蛇。或有地獄，驅逐鐵狗。或有地獄，盡駕鐵騾。
+或有地獄，取罪人舌，使牛耕之。或有地獄取罪人心，夜叉食之。或有地獄，鑊湯盛沸，煮罪人身。或有地獄，赤燒銅柱，使罪人抱。或有地獄，使諸火燒，趁及罪人。或有地獄，一向寒冰。或有地獄，無限糞尿。或有地獄，純飛鈒鑗。或有地獄，多攢火槍。或有地獄，唯撞胸背。或有地獄，但燒手足。或有地獄，盤絞鐵蛇。或有地獄，驅逐鐵狗。或有地獄，盡駕鐵騾。
 
 There is a hell which pulls out a criminal person’s tongue and ploughs it with an ox. There is a hell where a mean devil takes out the criminal person’s heart and eats it. There is a hell where they cook criminal peoples’ bodies in a big cauldron. There is a hell which burns copper pillars and makes criminal persons hold them. There is a hell which uses fire to burn criminal people. There is a hell which is always frozen and icy. There is a hell of endless excrement and urine. There is a hell of flying maces. There is a hell that is full of fire spears. There is a hell in which one’s chest or back are beaten. There is a hell where only hands or legs are burned. There is a hell where iron snakes twist and coil around one. There is a hell where iron dogs chase. There is a hell where all ride on iron donkeys.”
 

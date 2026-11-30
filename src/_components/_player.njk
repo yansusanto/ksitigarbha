@@ -1,0 +1,229 @@
+<audio id="recitation" src="{{ media.audioBase }}/{{ audio }}.mp3" preload="metadata" data-timings="/audio/{{ audio }}.json"></audio>
+<button id="play" type="button" aria-label="Play recitation" hidden>
+    <svg data-icon="play" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+    <svg data-icon="pause" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>
+    <span data-count class="text-xl font-bold"></span>
+</button>
+
+<style>
+    /* Written here because styles.css is built only from the classes already in use. */
+    .zi { cursor: pointer; border-radius: 0.2em; }
+    .zi[data-on] { background: #7f1d1d; color: #fff; }
+    #play {
+        position: fixed; right: 1rem; bottom: 1rem; width: 3.5rem; height: 3.5rem;
+        display: flex; align-items: center; justify-content: center;
+        border-radius: 9999px; cursor: pointer; background: #7f1d1d; color: #fff;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.25); z-index: 10;
+    }
+    #play[hidden] { display: none; }
+    #play svg { display: block; }
+    @media (prefers-color-scheme: dark) {
+        .zi[data-on], #play { background: #fca5a5; color: #0c0a09; }
+    }
+</style>
+
+<script>
+    (function () {
+        var NEXT_DELAY = 5; // seconds between the end of a chapter and the next one
+        var audio = document.getElementById('recitation');
+        var button = document.getElementById('play');
+        var han = /[㐀-䶿一-鿿]|[\ud840-\ud8bf][\udc00-\udfff]/g;
+        var chars = [], times = [], current = -1;
+        var timer = null; // set while counting down to the next chapter
+        var path = location.pathname;
+
+        // The recitation plays a little slower than it was recorded, at the same pitch.
+        audio.preservesPitch = true;
+        audio.defaultPlaybackRate = audio.playbackRate = 0.9;
+
+        // Put every Chinese character in its own element, in reading order.
+        // The chapter title is read first, then the text.
+        function wrap() {
+            var nodes = [];
+            [document.querySelector('#post-head h1'), document.querySelector('article.post')].forEach(function (root) {
+                var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+                while (walker.nextNode()) nodes.push(walker.currentNode);
+            });
+            var spans = [];
+            nodes.forEach(function (node) {
+                var text = node.nodeValue;
+                var found = text.match(han);
+                if (!found) return;
+                var fragment = document.createDocumentFragment();
+                var last = 0;
+                text.replace(han, function (char, at) {
+                    if (at > last) fragment.appendChild(document.createTextNode(text.slice(last, at)));
+                    var span = document.createElement('span');
+                    span.className = 'zi';
+                    span.textContent = char;
+                    fragment.appendChild(span);
+                    spans.push(span);
+                    last = at + char.length;
+                    return char;
+                });
+                if (last < text.length) fragment.appendChild(document.createTextNode(text.slice(last)));
+                node.parentNode.replaceChild(fragment, node);
+            });
+            return spans;
+        }
+
+        // Gets the chapter on the page ready to play.
+        function prepare() {
+            chars = wrap();
+            times = [];
+            current = -1;
+            var shown = chars.map(function (c) { return c.textContent; }).join('');
+            return fetch(audio.getAttribute('data-timings'))
+                .then(function (response) { return response.json(); })
+                .then(function (data) {
+                    if (shown !== data.text) {
+                        button.hidden = true;
+                        throw new Error('The text has changed since the audio was made. Run scripts/make-audio-elevenlabs.py again.');
+                    }
+                    times = data.times;
+                    button.hidden = false;
+                    // Clicking a character reads from that character.
+                    chars.forEach(function (span, i) {
+                        span.addEventListener('click', function () {
+                            audio.currentTime = times[i];
+                            light(i);
+                            audio.play();
+                        });
+                    });
+                });
+        }
+
+        function light(i) {
+            if (i === current) return;
+            if (current >= 0) chars[current].removeAttribute('data-on');
+            current = i;
+            if (i < 0) return;
+            chars[i].setAttribute('data-on', '');
+            var box = chars[i].getBoundingClientRect();
+            if (box.top < 80 || box.bottom > window.innerHeight - 120) {
+                chars[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        }
+
+        function sync() {
+            if (audio.ended || !times.length) return;
+            // The last character that has started; it stays lit through a pause.
+            var low = 0, high = times.length - 1, i = -1;
+            var now = audio.currentTime + 0.03;
+            while (low <= high) {
+                var mid = (low + high) >> 1;
+                if (times[mid] <= now) { i = mid; low = mid + 1; } else high = mid - 1;
+            }
+            light(i);
+        }
+
+        function loop() {
+            sync();
+            if (!audio.paused) requestAnimationFrame(loop);
+        }
+
+        function showState() {
+            var counting = timer !== null;
+            button.querySelector('[data-icon="play"]').style.display = !counting && audio.paused ? '' : 'none';
+            button.querySelector('[data-icon="pause"]').style.display = !counting && !audio.paused ? '' : 'none';
+            if (counting) return;
+            button.querySelector('[data-count]').textContent = '';
+            button.setAttribute('aria-label', audio.paused ? 'Play recitation' : 'Pause recitation');
+        }
+
+        function stopCountdown() {
+            if (timer === null) return;
+            clearInterval(timer);
+            timer = null;
+            showState();
+        }
+
+        // The button shows the seconds left. Pressing it stays on this chapter.
+        function startCountdown(url) {
+            var left = NEXT_DELAY;
+            var count = button.querySelector('[data-count]');
+            count.textContent = left;
+            button.setAttribute('aria-label', 'Cancel next chapter');
+            timer = setInterval(function () {
+                left -= 1;
+                if (left > 0) {
+                    count.textContent = left;
+                } else {
+                    stopCountdown();
+                    advance(url);
+                }
+            }, 1000);
+            showState();
+        }
+
+        // Brings the next chapter into this page. Browsers may block sound on a
+        // newly opened page, but not in a page where it has already been played.
+        function advance(url) {
+            var parts = ['#post-head', 'article.post', '#nextPost'];
+            fetch(url)
+                .then(function (response) {
+                    if (!response.ok) throw new Error('HTTP ' + response.status);
+                    return response.text();
+                })
+                .then(function (text) {
+                    var page = new DOMParser().parseFromString(text, 'text/html');
+                    var next = page.getElementById('recitation');
+                    var complete = next && parts.every(function (part) { return page.querySelector(part); });
+                    if (!complete) { location.href = url; return; }
+                    parts.forEach(function (part) {
+                        var old = document.querySelector(part);
+                        var fresh = page.querySelector(part);
+                        // The two links to the neighbouring chapters are replaced together.
+                        if (part === '#nextPost') { old = old.parentNode; fresh = fresh.parentNode; }
+                        old.replaceWith(document.adoptNode(fresh));
+                    });
+                    document.title = page.title;
+                    var canonical = document.querySelector('link[rel="canonical"]');
+                    if (canonical) canonical.href = page.querySelector('link[rel="canonical"]').getAttribute('href');
+                    history.pushState(null, '', url);
+                    path = location.pathname;
+                    window.scrollTo(0, 0);
+                    audio.setAttribute('data-timings', next.getAttribute('data-timings'));
+                    audio.src = next.getAttribute('src');
+                    return prepare().then(function () {
+                        return audio.play().catch(showState); // if blocked, the play button waits
+                    });
+                })
+                .catch(function (error) {
+                    console.error(error);
+                    if (location.pathname !== new URL(url, location.href).pathname) location.href = url;
+                });
+        }
+
+        function toggle() {
+            if (timer !== null) stopCountdown();
+            else if (audio.paused) audio.play();
+            else audio.pause();
+        }
+
+        audio.addEventListener('play', function () { stopCountdown(); showState(); requestAnimationFrame(loop); });
+        audio.addEventListener('pause', showState);
+        audio.addEventListener('seeked', sync);
+        audio.addEventListener('ended', function () {
+            light(-1);
+            showState();
+            var link = document.querySelector('#nextPost a');
+            if (link) startCountdown(link.getAttribute('href'));
+        });
+        button.addEventListener('click', toggle);
+
+        document.addEventListener('keydown', function (e) {
+            if (e.code !== 'Space' || e.metaKey || e.ctrlKey || e.altKey) return;
+            if (button.hidden || e.target.closest('button, a, input, textarea, select')) return;
+            e.preventDefault();
+            toggle();
+        });
+
+        // After moving on in place, Back and Forward need the page to load again.
+        window.addEventListener('popstate', function () {
+            if (location.pathname !== path) location.reload();
+        });
+
+        prepare().catch(function (error) { console.error(error); });
+    })();
+</script>

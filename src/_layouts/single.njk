@@ -13,6 +13,10 @@ layout: base.njk
     </article>
 </section>
 
+{% if audio %}
+    {% include '../_components/_player.njk' %}
+{% endif %}
+
 {% block share %}
     {% include '../_components/_share.njk' %}
 {% endblock share %}

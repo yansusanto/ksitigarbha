@@ -5,13 +5,14 @@ title: 利益存亡品第七
 description: Chapter 7 — Benefits for Deceased And Existing Beings
 featuredImg: 7
 date: 2021-02-07
+audio: chapter-7
 ---
 
 爾時地藏菩薩摩訶薩白佛言：「世尊，我觀是閻浮眾生，舉心動念，無非是罪。脫獲善利，多退初心。若遇惡緣，念念增益。是等輩人，如履泥塗，負於重石，漸困漸重，足步深邃。若得遇知識，替與減負，或全與負。是知識有大力故，復相扶助，勸令牢腳。若達平地，須省惡路，無再經歷。
 
 At that time, Bodhisattva Ksitigarbha, Mahasattva, said to Buddha, “World Honored One, I have observed sins of thought or action from everyone in all the worlds. Even though they do a few good deeds their kind hearts soon regress. If they fall into a bad circumstance, their evil thoughts will continue. It is as if these people are walking in mud carrying a heavy stone on their shoulders. The longer they walk, the harder they step. Their feet sink in mud and they cannot get themselves out. If they meet a knowledgeable person who can carry some or all the stones for them, this knowledgeable person has great power to help and persuade them not to go any further. After they arrive at a smooth plain, the knowledgeable one soon teaches them how to examine themselves and not to go through the mud again.
 
-世尊，習惡眾生，從纖毫間，便至無量。是諸眾生有如此習，臨命終時，父母眷屬，宜為設福，以資前路。或懸旛蓋及燃油燈。或轉讀尊經、或供養佛像及諸聖像，乃至念佛菩薩，及辟支佛名字，一名一號，歷臨終人耳根，或聞在本識。是諸眾生所造惡業，計其感果，必墮惡趣，緣是眷屬為臨終人修此聖因，如是眾罪，悉皆消滅。
+世尊，習惡眾生，從纖毫間，便至無量。是諸眾生有如此習，臨命終時，父母眷屬，宜為設福，以資前路。或懸旛蓋及然油燈。或轉讀尊經、或供養佛像及諸聖像，乃至念佛菩薩，及辟支佛名字，一名一號，歷臨終人耳根，或聞在本識。是諸眾生所造惡業，計其感果，必墮惡趣，緣是眷屬為臨終人修此聖因，如是眾罪，悉皆消滅。
 
 World Honored One, the minor offenses accumulate into major ones. Since most of these people have such bad habits, in order to help them to be reborn into a better life, their parents or relatives should make offerings or oblations for them after they pass away. They can hang pennants, light oil lamps or make statues of Buddha or Bodhisattva. They can also recite the sutras or the names of the Buddha and Bodhisattva. They should make sure that they keep every single word deep in their minds. Though these beings have fallen into evil karma, their criminal offenses can be eliminated by oblations and offerings in their name by their family or relatives.
 

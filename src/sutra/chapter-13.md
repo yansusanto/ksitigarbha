@@ -5,6 +5,7 @@ title: 囑累人天品第十三
 description: Chapter 13 — Entrusting The Human And Heavenly Beings
 featuredImg: 13
 date: 2021-02-13
+audio: chapter-13
 ---
 
 爾時世尊舉金色臂，又摩地藏菩薩摩訶薩頂，而作是言：「地藏地藏，汝之神力不可思議、汝之慈悲不可思議、汝之智慧不可思議、汝之辯才不可思議，正使十方諸佛，讚歎宣說汝之不思議事，千萬劫中，不能得盡。
@@ -19,7 +20,7 @@ Ksitigarbha, Ksitigarbha, remember what I speak of today in Trayastrimsa Heaven 
 
 Ksitigarbha, those beings of the worlds have unstable minds. They are used to doing evil. Even though they raise a good heart, they soon reject it. If they are in an evil environment, their minds will increase in evil little by little. Therefore, I incarnate hundreds, thousands or billions of forms, according to their personalities, to help and cultivate them.
 
-地藏，吾今殷勤，以天人眾，付囑於汝。未來之世，若有天人，及善男子善女人，於佛法中，種少善根，一毛一塵，一沙一渧，汝以道力，擁護是人，漸修無上，勿令退失。
+地藏，吾今慇懃，以天人眾，付囑於汝。未來之世中，若有天人，及善男子善女人，於佛法中，種少善根，一毛一塵，一沙一渧，汝以道力，擁護是人，漸修無上，勿令退失。
 
 Ksitigarbha, today, I sincerely entrust multitudes in the heavens and the worlds to you. In the future, if any heavenly being or any good man or good woman in any of the worlds plants a tiny good root in Buddhadharma, even as tiny as a hair, a speck of dust, a grain of sand or a drop of water, you should use your divine power to protect this person. Guide him on the path of Dharma, step by step and never allow him to regress or lose it.”
 
@@ -110,7 +111,7 @@ They will be rid of all bad karma.
 二十一者、去處盡通
 They will go anywhere without problems.
 
-二十二者、夜梦安乐
+二十二者、夜夢安樂
 They will have pleasant and peaceful dreams.
 
 二十三者、先亡離苦

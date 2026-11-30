@@ -18,9 +18,11 @@
 <script type='text/javascript'>
     const shareBtn = document.querySelector('.share-btn');
     const ogBtnContent = shareBtn.textContent;
-    const title = document.querySelector('h1').textContent;
-    let url = document.querySelector('link[rel=canonical]') && document.querySelector('link[rel=canonical]').href || window.location.href;
     shareBtn.addEventListener('click', () => {
+        // Read on each press: the player can move to the next chapter without a new page load.
+        const title = document.querySelector('h1').textContent;
+        const canonical = document.querySelector('link[rel=canonical]');
+        const url = canonical && canonical.href || window.location.href;
         if (navigator.share) {
             navigator
                 .share({title, url})

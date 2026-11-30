@@ -5,6 +5,7 @@ title: 如來讚歎品第六
 description: Chapter 6 — Admiration From The Buddha
 featuredImg: 6
 date: 2021-02-06
+audio: chapter-6
 ---
 
 爾時世尊舉身放大光明，遍照百千萬億恆河沙等諸佛世界。出大音聲，普告諸佛世界一切諸菩薩摩訶薩，及天、龍、鬼、神、人、非人等。「聽吾今日稱揚讚歎地藏菩薩摩訶薩，於十方世界，現大不可思議威神慈悲之力，救護一切罪苦之事。吾滅度後，汝等諸菩薩大士，及天龍鬼神等，廣作方便，衛護是經，令一切眾生證涅槃樂。」
@@ -47,15 +48,15 @@ Universally Expansive, if any good man or good woman paints Ksitigarbha’s port
 
 “Moreover, Universally Expansive, in the future world, if evil people, evil gods or evil ghosts ridicule or slander that good man or good woman who reverently makes offerings and praises, gazes at and bows to Bodhisattva Ksitigarbha’s image, by saying that this is completely without advantage or merit, or laughs at, or talks behind their backs, or persuades others to slander together, even if they only slander in one thought – the retributions from these peoples’ slanders will be to suffer great pains in Great Arbi for an infinite time. After finishing the sufferings in hell, they will become a hungry ghost. Through a thousand aeons, they will become a human, they will still have a hard life, for example, crippled, weak or poor. Because they are often upset and distressed by the evil karma that twists their hearts, they will again soon fall into evil. Therefore, Universally Expansive, to slander others’ offerings, not to mention having an evil mind to destroy the Dharma, will cause such retributions.”
 
-復次普廣：「若未來世，有男子女人，久處床枕，求生求死，了不可得。或夜夢惡鬼，乃及家親、或遊險道、或多魘寐、共鬼神遊。日月歲深，轉復尪瘵，眠中叫苦，慘悽不樂者。此皆是業道論對，未定輕重，或難捨壽、或不得癒，男女俗眼，不辨是事。
+復次普廣：「若未來世，有男子女人，久處床枕，求生求死，了不可得。或夜夢惡鬼，乃及家親、或遊險道、或多魘寐、共鬼神遊。日月歲深，轉復尪瘵，眠中叫苦，慘悽不樂者。此皆是業道論對，未定輕重，或難捨壽、或不得愈，男女俗眼，不辨是事。
 
 “Moreover, Universally Expansive, in the future, anyone who has a long illness and can neither live nor die, who always dreams of evil ghosts or dead families, or dreams of walking on dangerous roads with spirits and in which these situations continue for months to years, and has a chronic disease, groans in his dreams, and always feels grieved and unhappy, must have done something wrong or evil causing these retributions. This is all due to their past karma road, which is a judgement that has not been decided, and which is not allowing them to die, or to recover either. Most of the ordinary men or women cannot distinguish why these phenomena happen.
 
-但當對諸佛菩薩像前，高聲轉讀此經一遍。或取病人可愛之物，或衣服、寶貝，莊園、舍宅，對病人前，高聲唱言：我某甲等，為是病人對經像前捨諸等物，或供養經像、或造佛菩薩形像、或造塔寺、或燃油燈、或施常住。如是三白病人，遣令聞知。
+但當對諸佛菩薩像前，高聲轉讀此經一遍。或取病人可愛之物，或衣服、寶貝，莊園、舍宅，對病人前，高聲唱言：我某甲等，為是病人對經像前捨諸等物，或供養經像、或造佛菩薩形像、或造塔寺、或然油燈、或施常住。如是三白病人，遣令聞知。
 
 If anyone suffers from this kind of thing, this sutra should be read once aloud. In addition, one may take favorite article of the sick person, such as clothing, treasures, manors or houses, to give to charity or sell for offering and making Buddhas’ or Bodhisattva’s images. In front of the sick person’s face, he should speak loudly that he would like to give these up on behalf of the sick person. One could also build a temple, light an oil lamp, or donate money to a shrine. Speak this three times in front of the sick person and make sure that he hears what you say clearly.
 
-假令諸識分散，至氣盡者，乃至一日、二日、三日、四日至七日以來。但高聲白，高聲讀經。是人命終之後。宿殃重罪，至於五無間罪，永得解脫，所受生處，常知宿命。
+假令諸識分散，至氣盡者，乃至一日、二日、三日、四日至七日已來。但高聲白，高聲讀經。是人命終之後。宿殃重罪，至于五無間罪，永得解脫，所受生處，常知宿命。
 
 If he has already been in a coma or has breathed his last, you can still speak these words and read this sutra aloud for seven days. Because of this, after the person dies, his past heavy crimes can be released forever, including the five crimes which will lead him to Endless Hell. In his next life, he will always know the things that happened in his former life.
 
@@ -67,7 +68,7 @@ If any good man or good woman writes this sutra by hand or teaches others to wri
 
 Hence, Universally Expansive, if you see anyone read or recite this sutra, praise this sutra even with a single thought or respect this sutra as soon as he hears it, you must use every way to urge them to study hard and not to regress. They can obtain inconceivable merits both now and in the future.”
 
-復次普廣：「若未來世諸眾生等，或夢或寐，見諸鬼神乃及諸形，或悲、或啼、或愁、或嘆、或恐、或怖。此皆是一生十生百生千生過去父母、男女弟妹、夫妻眷屬，在於惡趣，未得出離，無處希望福力救拔，當告宿世骨肉，使作方便，願離惡道。」
+復次普廣：「若未來世諸眾生等，或夢或寐，見諸鬼神乃及諸形，或悲、或啼、或愁、或歎、或恐、或怖。此皆是一生十生百生千生過去父母、男女弟妹、夫妻眷屬，在於惡趣，未得出離，無處希望福力救拔，當告宿世骨肉，使作方便，願離惡道。」
 
 “Moreover, Universally Expansive, if those beings in the future dream of many gods, ghosts or even forms, and are always grieving, crying, distressed, sighing, terrified or anxious, they must have relatives from their past lives who have fallen into evil, and these relatives are unable to save themselves and have no way to ask people who have fortune or power for help. You should tell these people to do many convenient things to help their relatives get far away from the evil level.”
 
@@ -79,11 +80,11 @@ Hence, Universally Expansive, if you see anyone read or recite this sutra, prais
 
 “Moreover, Universally Expansive, in the future world, if the people of lower positions, such as servants, slaves or people who are not free, realize the former karma and wish to repent, they may gaze at and bow to Bodhisattva Ksitigarbha’s image, and with sincere devotion recite Ksitigarbha’s name ten thousand times during seven days. Such people after they finish this life will be reborn in noble families for thousands of lives and they will not suffer the pain of evil.”
 
-復次普廣：「若未來世中，閻浮提內，剎利、婆羅門、長者、居士、一切人等，及異姓種族，有新產者，或男或女，七日之中，早與讀誦此不可思議經典，更為念菩薩名，可滿萬遍。是新生子，或男或女，宿有殃報，便得解脫，安樂易養，壽命增長。若是承福生者，轉增安樂，及與壽命。」
+復次普廣：「若未來世中，閻浮提內，剎利、婆羅門、長者、居士、一切人等，及異姓種族，有新產者，或男或女，七日之中，早與讀誦此不思議經典，更為念菩薩名，可滿萬遍。是新生子，或男或女，宿有殃報，便得解脫，安樂易養，壽命增長。若是承福生者，轉增安樂，及與壽命。」
 
 “Moreover, Universally Expansive, in future generations around the worlds, no matter what type of people they are, if they recite the inconceivable sutra for seven days for their new born babies, male or female, and again recite Ksitigarbha’s name ten thousand times, these babies will be released from their past retributions, can be easily raised and will enjoy longevity. If the baby is born by his own fortune, his happiness and life will increase.”
 
-復次普廣：「若未來世眾生，於月一日、八日、十四日、十五日、十八日、二十三、二十四、二十八、二十九日、乃至三十日，是諸日等，諸罪結集，定其輕重。南閻浮提眾生，舉止動念，無不是業，無不是罪，何況恣情殺害、竊盜、邪婬、妄語、百千罪狀。
+復次普廣：「若未來世眾生，於月一日、八日、十四日、十五日、十八日、二十三、二十四、二十八、二十九日、乃至三十日，是諸日等，諸罪結集，定其輕重。南閻浮提眾生，舉止動念，無不是業，無不是罪，何況恣情殺害、竊盜、邪淫、妄語、百千罪狀。
 
 “Moreover, Universally Expansive, if those beings in the future can recite this sutra once in front of any Buddha’s or Bodhisattva’s image during certain ten days including the first, eight, fourteenth, fifteenth, eighteenth, twenty-third, twenty-fourth, twenty-eighth, twenty-ninth and thirtieth days of the lunar calendar, they will be safe, without any disasters. The neighboring families, both young and old, will be far away from evil.
 

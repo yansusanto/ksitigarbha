@@ -5,6 +5,7 @@ title: 地神護法品第十一
 description: Chapter 11 — Dharma-Protection From The Earth God
 featuredImg: 11
 date: 2021-02-11
+audio: chapter-11
 ---
 
 爾時堅牢地神白佛言：「世尊，我從昔來瞻視頂禮無量菩薩摩訶薩，皆是大不可思議神通智慧，廣度眾生。是地藏菩薩摩訶薩，於諸菩薩誓願深重，世尊，是地藏菩薩於閻浮提有大因緣。

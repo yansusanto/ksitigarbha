@@ -13,6 +13,7 @@ module.exports = function (eleventyConfig) {
 	eleventyConfig.addPassthroughCopy("./src/browserconfig.xml");
 	eleventyConfig.addPassthroughCopy("./src/admin/config.yml");
 	eleventyConfig.addPassthroughCopy("./src/img");
+	eleventyConfig.addPassthroughCopy("./src/audio");
 	eleventyConfig.addPassthroughCopy("manifest.json");
 
 	eleventyConfig.addPlugin(pluginNavigation);

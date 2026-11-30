@@ -5,17 +5,18 @@ title: 閻浮眾生業感品第四
 description: Chapter 4 — Beings’ Karmic Contribution
 featuredImg: 4
 date: 2021-02-04
+audio: chapter-4
 ---
 
-爾時地藏菩薩摩訶薩白佛言：「世尊，我承佛如來威神力故，遍百千萬億世界，分是身形，救拔一切業報眾生。若非如來大慈力故，即不能作如是變化。我今又蒙佛付囑，至阿逸多成佛以來，六道眾生，遣令度脫。唯然世尊，願不有慮。」
+爾時地藏菩薩摩訶薩白佛言：「世尊，我承佛如來威神力故，遍百千萬億世界，分是身形，救拔一切業報眾生。若非如來大慈力故，即不能作如是變化。我今又蒙佛付囑，至阿逸多成佛已來，六道眾生，遣令度脫。唯然世尊，願不有慮。」
 
 At that time, Bodhisattva Ksitigarbha, Mahasattva, said to Buddha, “World Honored One, relying upon your divine power, I am able to transform myself into many forms to save all beings in billions of worlds from their karmic retribution. If it were not for your benevolent power, I would not be able to transform myself. Now I am again bidden by Buddha to relieve those beings in the six levels. Yes, World Honored One, please do not be concerned.”
 
-爾時佛告地藏菩薩：「一切眾生未解脫者，性識無定，惡習結業，善習結果。為善為惡，逐境而生。輪轉五道，暫無休息，動經塵劫，迷惑障難。如魚游網。將是長流，脫入暫出，又復遭網。以是等輩，吾當憂念。汝既畢是往願，累劫重誓，廣度罪輩，吾復何慮。」
+爾時佛告地藏菩薩：「一切眾生未解脫者，性識無定，惡習結業，善習結果。為善為惡，逐境而生。輪轉五道，暫無休息，動經塵劫，迷惑障難。如魚遊網。將是長流，脫入暫出，又復遭網。以是等輩，吾當憂念。汝既畢是往願，累劫重誓，廣度罪輩，吾復何慮。」
 
 At that time, Buddha Sakyamuni told Bodhisattva Ksitigarbha, “Those beings who have not been liberated are very unstable. Bad habits cause karma, good habits caused good fruits, and whether habits are good or bad, beings are all influenced by environment. They transmigrate within the five levels like a wheel turning without stopping. They have been through many hardships for aeons. Like a fish swimming into a net and thinking that it is in a flowing stream, when the fish breaks out from the net, it becomes trapped again. Such beings are what I am always anxious about. But now, you are going to accomplish your vow to help the criminal people. So I have no need for concern.”
 
-說是語時，會中有一菩薩摩訶薩，名定自在王，白佛言：「世尊，地藏菩薩累劫以來，各發何願，今蒙世尊慇懃讚歎。唯願世尊，略而說之。」
+說是語時，會中有一菩薩摩訶薩，名定自在王，白佛言：「世尊，地藏菩薩累劫已來，各發何願，今蒙世尊慇懃讚歎。唯願世尊，略而說之。」
 
 When Buddha spoke these words in the meeting, a Bodhisattva, Mahasattva, name Self-Existent King asked, “World Honored One, what vow makes the Buddha praise Bodhisattva Ksitigarbha so much? Please World Honored One tell us.”
 
@@ -47,7 +48,7 @@ The arhan felt compassion for Bright Eyes. He meditated and saw that her mother 
 
 The arhan asked Bright Eyes, “What did your mother do when she was alive? She is now suffering in hell.”
 
-光目答言：「我母所習，唯好食噉魚鱉之屬。所食魚鱉，多食其子，或炒或煮，恣情食噉，計其命數，千萬復倍。尊者慈愍，如何哀救？」
+光目答言：「我母所習，唯好食噉魚鼈之屬。所食魚鼈，多食其子，或炒或煮，恣情食噉，計其命數，千萬復倍。尊者慈愍，如何哀救？」
 
 Bright Eyes answered, “My mother loved eating fish, especially baby fish. She fried or boiled thousands of baby fish, willfully, as she pleased. Please nobel one be merciful and help my mother.”
 
@@ -79,7 +80,7 @@ The baby answered, “I am suffering this retribution due to the karma of killin
 
 Bright Eyes asked about the situation in hell and the baby answered, “It was so horrible that I dare not remind myself of it again. And the sufferings there cannot be stated even in thousands of years.”
 
-光目聞已，啼淚號泣而白空界：「願我之母，永脫地獄，畢十三歲，更無重罪，及歷惡道。十方諸佛慈哀愍我，聽我為母所發廣大誓願。若得我母永離三途及斯下賤，乃至女人之身永劫不受者。願我自今日後，對清淨蓮華目如來像前，卻後百千萬億劫中，應有世界，所有地獄及三惡道諸罪苦眾生，誓願救拔，令離地獄惡趣，畜生餓鬼等，如是罪報等人，盡成佛竟，我然後方成正等正覺。」
+光目聞已，啼淚號泣而白空界：「願我之母，永脫地獄，畢十三歲，更無重罪，及歷惡道。十方諸佛慈哀愍我，聽我為母所發廣大誓願。若得我母永離三塗及斯下賤，乃至女人之身永劫不受者。願我自今日後，對清淨蓮華目如來像前，卻後百千萬億劫中，應有世界，所有地獄及三惡道諸罪苦眾生，誓願救拔，令離地獄惡趣，畜生餓鬼等，如是罪報等人，盡成佛竟，我然後方成正覺。」
 
 Bright Eyes wept and wailed after listening to the baby’s statement. She swore into empty space, “May my mother leave hell forever and not fall into evil again after her thirteen years on earth. Please all Buddhas from the Ten Directions have mercy upon me; listen to my solemn pledge for my mother. If my mother can leave the three evil levels forever, and does not take any humble position or ever be born as woman, I vow, in front of Buddha Pure-Lotus-Eyes that from now on I will save and work towards cultivating all beings in all worlds, hells and evil levels out of suffering. I do not want to become a Buddha until all of them become Buddhas.”
 
@@ -87,7 +88,7 @@ Bright Eyes wept and wailed after listening to the baby’s statement. She swore
 
 Bright Eyes then clearly heard Buddha Pure-Lotus- Eyes who told her, “Bright Eyes, you have great benevolent and compassion to make such a great vow for your mother. After your mother finishes thirteen years’ retribution, she will be born into Brahmin class for one hundred years. In her next life, she will again be born into the Land of No Concern for uncountable aeons. Then, she will become a Buddha to help to cross over as many human and heavenly beings as there are sands in the Ganges.”
 
-佛告定自在王：「爾時羅漢福度光目者，即無盡意菩薩是。光目母者，即解脫菩薩是，光目女者即地藏菩薩是。過去久遠劫中，如是慈愍，發恆河沙願，廣度眾生。未來世中，若有男子女人，不行善者行惡者，乃至不信因果者，邪婬妄語者，兩舌惡口者，毀謗大乘者，如是諸業眾生，必墮惡趣。
+佛告定自在王：「爾時羅漢福度光目者，即無盡意菩薩是。光目母者，即解脫菩薩是，光目女者即地藏菩薩是。過去久遠劫中，如是慈愍，發恆河沙願，廣度眾生。未來世中，若有男子女人，不行善者行惡者，乃至不信因果者，邪淫妄語者，兩舌惡口者，毀謗大乘者，如是諸業眾生，必墮惡趣。
 
 Buddha told Bodhisattva Self-Existent King, “The arhan who helped Bright Eyes at that time is now the Bodhisattva Inexhaustible-Intention. The mother of Bright Eyes is the Bodhisattva Liberation. And Bright Eyes herself is now the Bodhisattva Ksitigarbha. Throughout many aeons, Bodhisattva Ksitigarbha has crossed over all beings by his benevolence and compassion. He has made as many vows to rescue living beings as there are grains of sand in the Ganges.”
 
@@ -123,11 +124,11 @@ Buddha told the four kings, “Excellent, excellent. Now, for your benefit and f
 
 The Four Heavenly Kings said, “Yes, World Honored One, we would like to know.”
 
-佛告四天王：「地藏菩薩久遠劫來，迄至於今，度脫眾生，猶未畢願，慈愍此世罪苦眾生。復觀未來無量劫中，因蔓不斷，以是之故，又發重願。如是菩薩於娑婆世界，閻浮提中，百千萬億方便，而為教化。」
+佛告四天王：「地藏菩薩久遠劫來，迄至于今，度脫眾生，猶未畢願，慈愍此世罪苦眾生。復觀未來無量劫中，因蔓不斷，以是之故，又發重願。如是菩薩於娑婆世界，閻浮提中，百千萬億方便，而為教化。」
 
 Buddha told the Four Heavenly Kings, “Bodhisattva Ksitigarbha has helped and released all those beings from long time past to now, but he still has not completed his great vow. He has great benevolence and compassion for the suffering beings of this world. Because he observes that the causes of the beings’ karma and retribution are like grass that creep and spread fast, he again takes another strong vow. Therefore, Bodhisattva Ksitigarbha shows billions of convenient ways to help and cultivate all beings in the Saha World.”
 
-四天王，地藏菩薩若遇殺生者，說宿殃短命報。若遇竊盜者，說貧窮苦楚報。若遇邪婬者，說雀鴿鴛鴦報。若遇惡口者，說眷屬鬥諍報。若遇毀謗者，說無舌瘡口報。
+四天王，地藏菩薩若遇殺生者，說宿殃短命報。若遇竊盜者，說貧窮苦楚報。若遇邪淫者，說雀鴿鴛鴦報。若遇惡口者，說眷屬鬥諍報。若遇毀謗者，說無舌瘡口報。
 
 “Bodhisattva Kishigarbha persuades those who kill any creature not to kill, otherwise they will die young. Bodhisattva Ksitigarbha persuades those who steal things or rob people not to steal or rob, otherwise they will be poor and receive a hard lot. Bodhisattva Ksitigarbha persuades those licentious people to give up lustful behavior, otherwise they will be born as birds in future lives. Bodhisattva Ksitigarbha persuades those people who have abusive tongues not to speak bad language, otherwise their own relatives will fight with one another. Bodhisattva Ksitigarbha persuades those who are fond of slandering others not to libel anyone, otherwise in their future lives they will become mutes or their mouths will ulcerate.”
 

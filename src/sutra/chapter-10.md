@@ -5,6 +5,7 @@ title: 校量布施功德緣品第十
 description: Chapter 10 — Comparing The Merits of Making Offerings
 featuredImg: 10
 date: 2021-02-10
+audio: chapter-10
 ---
 
 爾時地藏菩薩摩訶薩，承佛威神，從座而起，胡跪合掌白佛言：「世尊，我觀業道眾生，校量布施，有輕有重，有一生受福，有十生受福，有百生千生受大福利者。是事云何，唯願世尊為我說之。」
@@ -19,7 +20,7 @@ Buddha told Bodhisattva Ksitigarbha, “Now, here in the Trayastrimsa Heaven Pal
 
 Ksitigarbha replied to Buddha, “I have no doubts about this matter, therefore, I will be glad to listen.”
 
-佛告地藏菩薩：「南閻浮提，有諸國王、宰輔大臣、大長者、大剎利、大婆羅門等，若遇最下貧窮，乃至癃殘瘖啞，聾癡無目，如是種種不完具者。是大國王等欲布施時，若能具大慈悲下心含笑，親手遍布施，或使人施，軟言慰喻，是國王等所獲福利，如布施百恆河沙佛功德之利。
+佛告地藏菩薩：「南閻浮提，有諸國王、宰輔大臣、大長者、大剎利、大婆羅門等，若遇最下貧窮，乃至癃殘瘖瘂，聾癡無目，如是種種不完具者。是大國王等欲布施時，若能具大慈悲下心含笑，親手遍布施，或使人施，軟言慰喻，是國王等所獲福利，如布施百恆河沙佛功德之利。
 
 Buddha told Bodhisattva Ksitigarbha, “In the worlds, there are kings, prime minister, officials, elders, Kshatriyas, Brahmins and so on. Suppose they do favors with benevolent hearts for the poor, blind, deaf, mute or crippled, asking others to help, or comfort the sufferings with tender words – the merits they gain will be the same as making offerings to Buddha.
 
@@ -39,7 +40,7 @@ Furthermore, Ksitigarbha, in the future worlds, if the kings can rebuild or repa
 
 Additionally, Ksitigarbha, in the future world, if these kings or Brahmins show mercy and give medicine, food or bedding to old people, sick people or pregnant women and make them peaceful and happy, such welfare and benefits are the best imaginable. They will be a king of Pure Dwelling Heaven for one hundred aeons, they will be a king of Six Desire Heaven for two hundred aeons and they will surely become Buddhas. They will never fall into the evil level and will hear no distressful voice for hundreds or thousands of generations.
 
-復次地藏! 若未來世中，有諸國王及婆羅門等，能作如是布施，獲福無量。更能迴向，不問多少，畢竟成佛，何況帝釋梵轉輪之報。是故地藏，普勸眾生當如是學。
+復次地藏! 若未來世中，有諸國王及婆羅門等，能作如是布施，獲福無量。更能迴向，不問多少，畢竟成佛，何況釋梵轉輪之報。是故地藏，普勸眾生當如是學。
 
 Furthermore, Ksitigarbha, in the future world, the kings or Brahmins who can bestow such a gift will obtain endless merits. If they can dedicate these merits to all those beings around the Dharma World, they will finally all become Buddhas – not to mention becoming Shakra, Brahma or Wheel-Turning Kings. Therefore, Ksitigarbha, you should persuade all those beings to do this.
 
