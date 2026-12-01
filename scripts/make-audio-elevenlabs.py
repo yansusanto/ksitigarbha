@@ -8,6 +8,8 @@ off. Part 0 is the chapter title and the rest is the text. Each part returns the
   python3 scripts/make-audio-elevenlabs.py 1 --part 1   make one part (uses credits)
   python3 scripts/make-audio-elevenlabs.py 1 --all      make the missing parts, then join
 
+Use "dedication" in place of the number for the closing verse.
+
 Parts are kept in .tts/elevenlabs/ and are never made twice unless the text
 changes. Joining writes src/audio/chapter-N.mp3 and chapter-N.json; the files
 they replace are copied to the same folder first.
@@ -19,6 +21,9 @@ timings, and list that name under "files" in media.json:
 
   wrangler r2 object put sutra/chapter-N.CODE.mp3 --file src/audio/chapter-N.mp3 \\
       --content-type audio/mpeg --cache-control "public, max-age=86400" --remote
+
+Do not open a new address before the upload: the "not found" answer is saved
+for some hours.
 
 The timings stay in the repository. Commit them with the matching upload.
 
@@ -43,6 +48,7 @@ CACHE = ROOT / ".tts/elevenlabs"
 VOICE = "4AfodMgwXps9oZFhHzoj"  # Yun, Prime Mandarin Broadcast Anchor
 MODEL = "eleven_v4"
 FORMAT = "mp3_44100_128"
+VERSE = "dedication"  # src/dedication.md
 PART_CHARS = 300  # a part holds whole paragraphs, up to about this many characters
 TITLE_GAP = 38  # silent frames after the title, about one second
 SLOWEST, FASTEST = 1.5, 5.0  # believable Chinese characters per second
@@ -50,9 +56,22 @@ SLOWEST, FASTEST = 1.5, 5.0  # believable Chinese characters per second
 HAN = re.compile(r"[㐀-䶿一-鿿\U00020000-\U0003ffff]")
 
 
+def stem(chapter):
+    """The name of a page's audio files."""
+    return VERSE if chapter == VERSE else f"chapter-{chapter}"
+
+
+def source(chapter):
+    return ROOT / ("src/dedication.md" if chapter == VERSE else f"src/sutra/chapter-{chapter}.md")
+
+
 def paragraphs(chapter):
-    path = ROOT / f"src/sutra/chapter-{chapter}.md"
-    body = path.read_text(encoding="utf-8").split("---", 2)[2]
+    body = source(chapter).read_text(encoding="utf-8").split("---", 2)[2]
+    if chapter == VERSE:
+        # The verse is shown without punctuation. It is added to the spoken text
+        # so that the reader pauses after each line.
+        lines = re.findall(r"<p>(.*?)</p>", body)
+        return ["".join(line + ("。" if n % 2 else "，") for n, line in enumerate(lines))]
     return [re.sub(r"[\s*「」『』]", "", line) for line in body.split("\n") if HAN.search(line)]
 
 
@@ -67,7 +86,7 @@ def split_parts(lines):
 
 
 def title(chapter):
-    path = ROOT / f"src/sutra/chapter-{chapter}.md"
+    path = source(chapter)
     head = path.read_text(encoding="utf-8").split("---", 2)[1]
     found = re.search(r"^title:\s*(.+?)\s*$", head, re.M)
     if not found or not HAN.search(found.group(1)):
@@ -77,8 +96,8 @@ def title(chapter):
 
 def part_paths(chapter, number, text):
     digest = hashlib.sha256(f"{VOICE}|{MODEL}|{FORMAT}|{text}".encode()).hexdigest()[:10]
-    stem = CACHE / f"chapter-{chapter}" / f"part-{number:02d}-{digest}"
-    return stem.with_suffix(".mp3"), stem.with_suffix(".json")
+    part = CACHE / stem(chapter) / f"part-{number:02d}-{digest}"
+    return part.with_suffix(".mp3"), part.with_suffix(".json")
 
 
 def api_key():
@@ -216,22 +235,26 @@ def join(chapter, made):
         times += [round(offset + t, 2) for t in starts]
         offset += len(block) * 1152 / 44100
     out = ROOT / "src/audio"
-    backup = CACHE / f"chapter-{chapter}" / "replaced"
+    backup = CACHE / stem(chapter) / "replaced"
     backup.mkdir(parents=True, exist_ok=True)
-    for name in (f"chapter-{chapter}.mp3", f"chapter-{chapter}.json"):
+    for name in (f"{stem(chapter)}.mp3", f"{stem(chapter)}.json"):
         if (out / name).exists() and not (backup / name).exists():
             shutil.copy2(out / name, backup / name)
-    (out / f"chapter-{chapter}.mp3").write_bytes(b"".join(audio))
-    (out / f"chapter-{chapter}.json").write_text(
+    (out / f"{stem(chapter)}.mp3").write_bytes(b"".join(audio))
+    (out / f"{stem(chapter)}.json").write_text(
         json.dumps({"text": text, "times": times}, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
-    print(f"chapter {chapter}: {len(text)} characters, {offset / 60:.1f} minutes, written to {out}")
+    print(f"{stem(chapter)}: {len(text)} characters, {offset / 60:.1f} minutes, written to {out}")
 
 
 def main():
     parser = argparse.ArgumentParser(description="Sutra audio from ElevenLabs.")
-    parser.add_argument("chapter", type=int)
+    parser.add_argument(
+        "chapter",
+        type=lambda value: value if value == VERSE else int(value),
+        help=f'a chapter number, or "{VERSE}" for the closing verse',
+    )
     choice = parser.add_mutually_exclusive_group()
     choice.add_argument("--part", type=int, help="make one part (uses credits)")
     choice.add_argument("--all", action="store_true", help="make missing parts and join them")

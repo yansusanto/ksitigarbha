@@ -10,6 +10,13 @@
         {% set middleText = 'read' %}
     {% endif %}
 {% endif %}
+{# A page outside the chapter list, named in the front matter. #}
+{% if previousPage and not previousPost %}
+    {% set previousPost = { url: previousPage.url, data: { description: previousPage.description } } %}
+{% endif %}
+{% if nextPage and not nextPost %}
+    {% set nextPost = { url: nextPage.url, data: { description: nextPage.description } } %}
+{% endif %}
 {% if previousPost or nextPost %}
     <div class="grid grid-cols-2 max-w-screen-lg mx-auto px-5 gap-x-2 md:border-t border-gray-200 dark:border-gray-600">
         <div id="previousPost" class="py-5">

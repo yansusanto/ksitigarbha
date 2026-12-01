@@ -110,7 +110,7 @@
                 var text = node.nodeValue;
                 var found = text.match(han);
                 if (!found) return;
-                if (!node.parentNode.closest('#post-head') && !/[A-Za-z]/.test(text)) {
+                if (!node.parentNode.closest('#post-head, .verse') && !/[A-Za-z]/.test(text)) {
                     var made = boxes(text);
                     var grid = made.grid;
                     node.parentNode.replaceChild(grid, node);
@@ -135,8 +135,8 @@
                 });
                 if (last < text.length) fragment.appendChild(document.createTextNode(text.slice(last)));
                 // In the text, the whole Chinese run is enlarged, punctuation included.
-                // The title is already large.
-                if (!node.parentNode.closest('#post-head')) {
+                // The title is already large, and the verse page sets its own size.
+                if (!node.parentNode.closest('#post-head, .verse')) {
                     var run = document.createElement('span');
                     run.className = 'zh';
                     run.appendChild(fragment);

@@ -6,6 +6,9 @@ description: Chapter 13 — Entrusting The Human And Heavenly Beings
 featuredImg: 13
 date: 2021-02-13
 audio: chapter-13
+nextPage:
+  url: /sutra/dedication/
+  description: Dedication of Merit
 ---
 
 爾時世尊舉金色臂，又摩地藏菩薩摩訶薩頂，而作是言：「地藏地藏，汝之神力不可思議、汝之慈悲不可思議、汝之智慧不可思議、汝之辯才不可思議，正使十方諸佛，讚歎宣說汝之不思議事，千萬劫中，不能得盡。
