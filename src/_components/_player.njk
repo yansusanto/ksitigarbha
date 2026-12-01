@@ -11,6 +11,11 @@
     /* Chinese text is larger than the English beside it. */
     .zh { font-size: 1.35em; line-height: 1.8; }
     .zi[data-on] { background: #7f1d1d; color: #fff; }
+    /* Book layout: every character and punctuation mark has a box of the same width. */
+    .zh-grid { display: block; padding-right: 0.5em; letter-spacing: 0; text-align: left; }
+    .zh-box { display: inline-block; width: var(--box); text-align: center; white-space: nowrap; }
+    /* A closing mark that would start a line hangs at the end of the line above. */
+    .zh-box.zh-hang { width: 0; text-align: left; letter-spacing: -0.5em; }
     #play {
         position: fixed; right: 1rem; bottom: 1rem; width: 3.5rem; height: 3.5rem;
         display: flex; align-items: center; justify-content: center;
@@ -38,6 +43,60 @@
         audio.preservesPitch = true;
         audio.defaultPlaybackRate = audio.playbackRate = 0.9;
 
+        // Puts each character and each punctuation mark in a box, for the book layout.
+        function boxes(text) {
+            var grid = document.createElement('span');
+            grid.className = 'zh zh-grid';
+            var spans = [];
+            // Spaces are dropped, except one that is all that separates two phrases:
+            // it becomes an empty box.
+            var kept = text.trim().replace(/([㐀-鿿])\s+(?=[㐀-鿿])/g, '$1\u0000').replace(/\s+/g, '');
+            Array.from(kept).forEach(function (char) {
+                if (char === '\u0000') char = '\u3000';
+                var box = document.createElement('span');
+                box.className = 'zh-box';
+                if (char.match(han)) {
+                    var span = document.createElement('span');
+                    span.className = 'zi';
+                    span.textContent = char;
+                    box.appendChild(span);
+                    spans.push(span);
+                } else {
+                    box.textContent = char;
+                    box.setAttribute('data-mark', /[「『（《〈“‘]/.test(char) ? 'open' : 'close');
+                }
+                grid.appendChild(box);
+            });
+            return { grid: grid, spans: spans };
+        }
+
+        // Fits the boxes to the width of the page. No line starts with a closing
+        // mark or ends with an opening one.
+        function layout() {
+            document.querySelectorAll('.zh-grid').forEach(function (grid) {
+                grid.querySelectorAll('.zh-pad').forEach(function (pad) { pad.remove(); });
+                var style = getComputedStyle(grid);
+                var width = grid.getBoundingClientRect().width - parseFloat(style.paddingRight);
+                var columns = Math.max(1, Math.floor(width / (parseFloat(style.fontSize) * 1.15)));
+                grid.style.setProperty('--box', Math.floor(width / columns * 64) / 64 + 'px');
+                var column = 0;
+                Array.from(grid.children).forEach(function (box, i) {
+                    var mark = box.getAttribute('data-mark');
+                    var hang = mark === 'close' && column === 0 && i > 0;
+                    box.classList.toggle('zh-hang', hang);
+                    if (hang) return;
+                    if (mark === 'open' && column === columns - 1) {
+                        var pad = document.createElement('span');
+                        pad.className = 'zh-box zh-pad';
+                        pad.textContent = '\u3000'; // keeps it level with the others
+                        grid.insertBefore(pad, box);
+                        column = 0;
+                    }
+                    column = (column + 1) % columns;
+                });
+            });
+        }
+
         // Put every Chinese character in its own element, in reading order.
         // The chapter title is read first, then the text.
         function wrap() {
@@ -51,6 +110,17 @@
                 var text = node.nodeValue;
                 var found = text.match(han);
                 if (!found) return;
+                if (!node.parentNode.closest('#post-head') && !/[A-Za-z]/.test(text)) {
+                    var made = boxes(text);
+                    var grid = made.grid;
+                    node.parentNode.replaceChild(grid, node);
+                    // The block already ends the line, so a line break after it would leave a gap.
+                    var end = grid;
+                    while (!end.nextSibling && end.parentNode.nodeName !== 'P') end = end.parentNode;
+                    if (end.nextSibling && end.nextSibling.nodeName === 'BR') end.nextSibling.remove();
+                    spans = spans.concat(made.spans);
+                    return;
+                }
                 var fragment = document.createDocumentFragment();
                 var last = 0;
                 text.replace(han, function (char, at) {
@@ -74,6 +144,7 @@
                 }
                 node.parentNode.replaceChild(fragment, node);
             });
+            layout();
             return spans;
         }
 
@@ -230,6 +301,8 @@
             e.preventDefault();
             toggle();
         });
+
+        window.addEventListener('resize', layout);
 
         // After moving on in place, Back and Forward need the page to load again.
         window.addEventListener('popstate', function () {

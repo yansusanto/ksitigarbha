@@ -91,7 +91,7 @@ This daughter cried a long time and gazed tenderly at Buddha. Suddenly, there wa
 
 The daughter placed both her hands together gratefully and answered, ” Who are you that has come to comfort and relieve me of my anxiety? Since my mother passed away, I think of her day and night. I do not know where I can go to ask about her.”
 
-時空中有聲，再報女曰：「 我是汝所瞻禮者：過去覺華定自在王如來。 見汝憶母， 倍於常情 眾生之分， 故來告示。」
+時空中有聲，再報女曰：「 我是汝所瞻禮者：過去覺華定自在王如來。 見汝憶母， 倍於常情眾生之分， 故來告示。」
 
 The voice sounded in the sky again, “I am the Buddha you are worshiping, Buddha Enlightenment-Flower Self-Sufficient King. I know you miss your mother more than those ordinary beings. So I come especially to tell you.”
 
@@ -111,7 +111,7 @@ Buddha Enlightenment-Flower Self-Sufficient King said, “After your offerings h
 
 The daughter meditated for one day and one night. Unexpectedly, she felt that she had arrived at a shore next to a sea with bubbling, boiling water. Many fierce beasts with iron bodies were flying and running back and forth above the sea. She saw many men and women who were eaten and bitten by evil blood-thirsty animals. She saw many monstrous devils with many hands, eyes, legs or heads. Their teeth grew out of their mouths and were sharp as swords. The devil frightened, chased and seized criminal persons, and twisted their heads and feet together. No one dared to willingly look at these terrifying sights. Because the daughter was meditating on Buddha, she was not afraid of these scenes.
 
-有一鬼王， 名曰無毒 稽首來迎，白聖女曰：「善哉！菩薩！ 何緣來此？」
+有一鬼王， 名曰無毒，稽首來迎，白聖女曰：「善哉！菩薩！ 何緣來此？」
 
 A ghost king named Poisonless greeted this saintly woman and said, “Excellent, Bodhisattva, why are you here?”
 
