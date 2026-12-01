@@ -1,4 +1,4 @@
-<audio id="recitation" src="{{ media.audioBase }}/{{ audio }}.mp3" preload="metadata" data-timings="/audio/{{ audio }}.json"></audio>
+<audio id="recitation" src="{{ media.audioBase }}/{{ media.files[audio] or audio }}.mp3" preload="metadata" data-timings="/audio/{{ audio }}.json"></audio>
 <button id="play" type="button" aria-label="Play recitation" hidden>
     <svg data-icon="play" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
     <svg data-icon="pause" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>
@@ -83,6 +83,8 @@
             times = [];
             current = -1;
             var shown = chars.map(function (c) { return c.textContent; }).join('');
+            // Only now may the text change script: the check above uses it as written.
+            document.dispatchEvent(new Event('chapter-shown'));
             return fetch(audio.getAttribute('data-timings'))
                 .then(function (response) { return response.json(); })
                 .then(function (data) {

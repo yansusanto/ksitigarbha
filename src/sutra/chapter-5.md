@@ -16,7 +16,7 @@ At that time, Bodhisattva Samantabhadra, Mahasattva, said to Bodhisattva Ksitiga
 
 Bodhisattva Ksitigarbha answered, “Merciful One, now, receiving Buddha’s divine power and the Mahasattva’s power, I will explain in general the names of the hells and situations of the retributions. Merciful One, east of this world there is a dark Iron-Fence Mountain. This mountain is black and deep and has neither sunlight nor moonlight.
 
-有大地獄，號極無間，又有地獄，名大阿鼻。復有地獄，名曰四角；復有地獄，名曰飛刀；復有地獄，名曰火箭；復有地獄，名曰夾山；復有地獄，名曰通槍；復有地獄，名曰鐵車；復有地獄，名曰鐵床；復有地獄，名曰鐵牛；復有地獄，名曰鐵衣；復有地獄，名曰千刃；復有地獄，名曰鐵驢；復有地獄，名曰洋銅；復有地獄，名曰抱柱；復有地獄，名曰流火；復有地獄，名曰耕舌；復有地獄，名曰剉首；復有地獄，名曰燒腳；復有地獄，名曰啗眼；復有地獄，名曰鐵丸；復有地獄，名曰諍論；復有地獄，名曰鐵鈇；復有地獄，名曰多瞋。
+有大地獄，號極無間，又有地獄，名大阿鼻。復有地獄，名曰四角；復有地獄，名曰飛刀；復有地獄，名曰火箭；復有地獄，名曰夾山；復有地獄，名曰通槍；復有地獄，名曰鐵車；復有地獄，名曰鐵床；復有地獄，名曰鐵牛；復有地獄，名曰鐵衣；復有地獄，名曰千刃；復有地獄，名曰鐵驢；復有地獄，名曰烊銅；復有地獄，名曰抱柱；復有地獄，名曰流火；復有地獄，名曰耕舌；復有地獄，名曰剉首；復有地獄，名曰燒腳；復有地獄，名曰啗眼；復有地獄，名曰鐵丸；復有地獄，名曰諍論；復有地獄，名曰鐵鈇；復有地獄，名曰多瞋。
 
 Within the mountain there is a large hell called Infinite Hell. In this Infinite Hell is another hell named Great Arbi. In this Great Arbi Hell, there are many small hells as follows:
 

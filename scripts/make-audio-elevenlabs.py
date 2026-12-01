@@ -13,9 +13,11 @@ changes. Joining writes src/audio/chapter-N.mp3 and chapter-N.json; the files
 they replace are copied to the same folder first.
 
 The pages play the MP3 from the Cloudflare R2 bucket "sutra" (address in
-src/_data/media.json), so upload it after joining:
+src/_data/media.json), so upload it after joining. Upload remade audio under a
+new name, so that saved copies of the old file are never played with the new
+timings, and list that name under "files" in media.json:
 
-  wrangler r2 object put sutra/chapter-N.mp3 --file src/audio/chapter-N.mp3 \\
+  wrangler r2 object put sutra/chapter-N.CODE.mp3 --file src/audio/chapter-N.mp3 \\
       --content-type audio/mpeg --cache-control "public, max-age=86400" --remote
 
 The timings stay in the repository. Commit them with the matching upload.

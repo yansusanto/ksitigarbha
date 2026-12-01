@@ -1,0 +1,67 @@
+<div id="script-switch" role="group" aria-label="Chinese script">
+    <button type="button" data-script="hant" lang="zh-Hant" aria-label="Traditional Chinese">繁</button>
+    <button type="button" data-script="hans" lang="zh-Hans" aria-label="Simplified Chinese">简</button>
+</div>
+
+<style>
+    /* Written here because styles.css is built only from the classes already in use. */
+    #script-switch {
+        position: absolute; top: 1rem; right: 1rem; display: flex; overflow: hidden;
+        border: 1px solid #7f1d1d; border-radius: 9999px; z-index: 10;
+    }
+    #script-switch button {
+        min-width: 2.75rem; height: 2.25rem; cursor: pointer; font-size: 1rem;
+        background: transparent; color: #7f1d1d;
+    }
+    #script-switch button[aria-pressed="true"] { background: #7f1d1d; color: #fff; }
+    @media (prefers-color-scheme: dark) {
+        #script-switch { border-color: #fca5a5; }
+        #script-switch button { color: #fca5a5; }
+        #script-switch button[aria-pressed="true"] { background: #fca5a5; color: #0c0a09; }
+    }
+</style>
+
+<script>
+    (function () {
+        // One Simplified character for each Traditional one, made by scripts/make-simplified.cjs.
+        var from = '{{ hans.from }}', to = '{{ hans.to }}';
+        var table = {};
+        for (var i = 0; i < from.length; i++) table[from[i]] = to[i];
+
+        var buttons = document.querySelectorAll('#script-switch button');
+        var script = 'hant';
+        try { if (localStorage.getItem('script') === 'hans') script = 'hans'; } catch (e) {}
+        var title = null; // the tab title as written, and as last shown
+
+        function simplify(text) {
+            return text.replace(/[㐀-鿿]/g, function (c) { return table[c] || c; });
+        }
+
+        function show() {
+            var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+            while (walker.nextNode()) {
+                var node = walker.currentNode;
+                if (node.parentNode.closest('script, style, #script-switch')) continue;
+                // Remember the text as written, to be able to switch back.
+                if (node.hant === undefined) node.hant = node.nodeValue;
+                var text = script === 'hans' ? simplify(node.hant) : node.hant;
+                if (node.nodeValue !== text) node.nodeValue = text;
+            }
+            if (!title || document.title !== title.shown) title = { hant: document.title };
+            title.shown = script === 'hans' ? simplify(title.hant) : title.hant;
+            document.title = title.shown;
+            buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.script === script); });
+        }
+
+        buttons.forEach(function (b) {
+            b.addEventListener('click', function () {
+                script = b.dataset.script;
+                try { localStorage.setItem('script', script); } catch (e) {}
+                show();
+            });
+        });
+        // Sent by the player once it has brought in the next chapter.
+        document.addEventListener('chapter-shown', show);
+        show();
+    })();
+</script>

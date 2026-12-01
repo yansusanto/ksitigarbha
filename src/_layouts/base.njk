@@ -504,5 +504,7 @@
         {% block footer %}
             {% include "../_components/_footer.njk" %}
         {% endblock %}
+        {# Last, so that it also converts everything above. #}
+        {% include "../_components/_script-switch.njk" %}
     </body>
 </html>

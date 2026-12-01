@@ -36,7 +36,7 @@ Besides, endless time ago, there was a Buddha named Lion Roar, any man or woman 
 
 There was another Buddha named Victorious Contemplation in the past. Any man or woman who hears his name and worships or praises him with utmost mind will be a Brahma King in the assemblies where one thousand Buddhas are gathered and will be ordained and prophesied as a future Buddha.
 
-又於過去有佛出世，號毘婆尸。若有男子女人聞是佛名，永不墮惡道，常生人天，受勝妙樂。
+又於過去有佛出世，號毘婆尸佛。若有男子女人聞是佛名，永不墮惡道，常生人天，受勝妙樂。
 
 There was a Buddha named Visapin in the past. Any man or woman who hears this name will never fall into the evil level and will be born in heaven with the most wonderful pleasure.
 
