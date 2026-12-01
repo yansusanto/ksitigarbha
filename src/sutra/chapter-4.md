@@ -36,7 +36,7 @@ Buddha Sakyamuni told Bodhisattva Self-Existent King, “The king who wished to 
 
 The arhan asked her what she wanted.
 
-光目答曰：「我以母亡之日，資福救拔，未知我母生處何趣？」
+光目答言：「我以母亡之日，資福救拔，未知我母生處何趣？」
 
 Bright Eyes answered, “I have prayed and given offerings in memory of my mother since the day she died. I wish to know where my mother is now.”
 

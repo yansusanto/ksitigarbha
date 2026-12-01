@@ -18,7 +18,7 @@ const SRC = path.join(__dirname, '..', 'src');
 // Kept as written: the Simplified form is missing from many fonts.
 const KEEP = new Set(['鈇']);
 // Forms chosen for this site, in place of the converter's.
-const OVERRIDE = new Map([['燄', '焰'], ['噉', '啖'], ['鼈', '鳖'], ['毘', '毗'], ['啗', '啖'], ['瞋', '嗔'], ['旛', '幡'], ['勑', '敕']]);
+const OVERRIDE = new Map([['燄', '焰'], ['噉', '啖'], ['鼈', '鳖'], ['毘', '毗'], ['啗', '啖'], ['瞋', '嗔'], ['旛', '幡'], ['勑', '敕'], ['吒', '吒']]);
 const HAN = /[㐀-䶿一-鿿\u{20000}-\u{3ffff}]/u;
 
 function files(folder) {

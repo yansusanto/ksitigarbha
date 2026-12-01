@@ -60,7 +60,7 @@ Ksitigarbha continued, “Those beings who commit such crimes will fall into End
 
 Lady Maya asked Bodhisattva Ksitigarbha again, “Why are those hells called ‘Endless’?”
 
-地藏白言：「聖母，諸有地獄在大鐵圍山之內，其大地獄有一十八所，次有五百，名號各別，次有千百，名字亦別。無間獄者，其獄城周匝八萬餘里，其城純鐵，高一萬里，城上火聚，少有空缺。其獄城中，諸獄相連，名號各別。獨有一獄，名曰無間，其獄周匝萬八千里，獄牆高一千里，悉是鐵為，上火徹下，下火徹上。鐵蛇鐵狗，吐火馳逐獄牆之上，東西而走。
+地藏白言：「聖母，諸有地獄在大鐵圍山之內，其大地獄有一十八所，次有五百，名號各別，次有千百，名字亦別。無間獄者，其獄城周匝八萬餘里，其城純鐵，高一萬里，城上火聚，少有空缺。其獄城中，諸獄相連，名號各別。獨有一獄，名曰無間，其獄周匝萬八千里，獄牆高一千里，悉是鐵圍，上火徹下，下火徹上。鐵蛇鐵狗，吐火馳逐獄牆之上，東西而走。
 
 Ksitigarbha replied, “Saintly mother, there are eighteen big hells, then five hundred major hells which have different names and thousands of secondary hells with different names, too. All hells are within the Iron-Fence Mountain. Endless Hell is eighty thousand miles in circumference, ten thousand miles high, and the buildings and walls around it are made of iron. The hell is surrounded by a wall of flames making it impossible to escape. Within this hell, many secondary hells are connected together and they also have different names. There is just one hell here which is properly named ‘Endless’. This hell is made of solid iron, is eighteen thousand miles in circumference and its wall is one thousand miles high. Below and above is all burning fire. There are iron snakes and dogs chasing and breathing out fire along the wall.”
 

@@ -24,7 +24,7 @@ At that time, Yama, Son of Heaven, knelt down, placed his hands together and ask
 
 Buddha told Yama, Son of Heaven, “Whatever you ask, I shall explain it to you.”
 
-是時閻羅天子瞻禮世尊，及迴視地藏菩薩，而白佛言：「世尊，我觀地藏菩薩在六道中，百千方便而度罪苦眾生，不辭疲倦，是大菩薩有如是不可思議神通之事。然諸眾生脫獲罪報，未久之間，又墮惡道。世尊，是地藏菩薩既有如是不可思議神力，云何眾生而不依止善道，永取解脫？唯願世尊為我解說。」
+是時閻羅天子瞻禮世尊，及迴視地藏菩薩，而白佛言：「世尊，我觀地藏菩薩在六道中，百千方便而度罪苦眾生，不辭疲倦，是大菩薩有如是不可思議神通之事。然諸眾生獲脫罪報，未久之間，又墮惡道。世尊，是地藏菩薩既有如是不可思議神力，云何眾生而不依止善道，永取解脫？唯願世尊為我解說。」
 
 At that time, Yama, Son of Heaven looked at Buddha with respect, turned his head towards Bodhisattva Ksitigarbha and said, “World Honored One, as we have observed, Bodhisattva Ksitigarbha has used hundreds and thousands of convenient way to help and cultivate the suffering offenders of the six levels. He never feels tired. This great Bodhisattva has such inconceivable divine power. But these beings fall into evil soon after they are relieved from their criminal retributions. World Honored One, since this Bodhisattva Ksitigarbha has such unimaginable divine power, why do not all beings follow the Dharma and be relieved from pain forever? Will World Honored One please explain this to us.”
 
@@ -92,6 +92,6 @@ Buddha told Life Master Ghost King, “You have great benevolence to make such a
 
 The ghost king replied to Buddha, “Please do not be concerned. I shall do my best to protect all beings in all the worlds so that they will have happiness both at the time of birth and at the time of death. I hope they will believe my word so they will be released, receive happiness, and earn numerous merits.”
 
-爾時佛告地藏菩薩：「是大鬼王主命者，已曾經百千生，作大鬼王，於生死中，擁護眾生。是大士慈悲願故，現大鬼身，實非鬼也。卻後過一百七十劫，當得成佛，號曰無相如來，劫名安樂，世界名淨住，其佛壽命不可計劫。地藏，是大鬼王，其事如是不可思議，所度天人亦不可限量。」
+爾時佛告地藏菩薩：「是大鬼王主命者，已曾經百千生，作大鬼王，於生死中，擁護眾生。是大士慈悲願故，現大鬼身，實非鬼也。卻後過一百七十劫，當得成佛，號曰無相如來，劫名安樂，世界名淨住，其佛壽命不可計劫。地藏，是大鬼王，其事如是不可思議，所度人天亦不可限量。」
 
 At that time, Buddha told Bodhisattva Ksitigarbha, “This Life Master King has already been a great ghost king for thousands of generations. Supporting and protecting all those beings between life and death is the benevolent merciful power of his vow. He is now incarnated as a ghost king, but in reality he is not a ghost. One hundred and seventy aeons from now, in an aeon named Tranquility, he will be a Buddha named No Appearance Thus Come One. His kalpa will be named Happiness. The world he lives in will be called Pure Dwelling and his age will be uncountable. Ksitigarbha, everything about this great ghost king is unimaginable. The people he has saved, is saving and will save in all the worlds and in heavens are innumerable.”
