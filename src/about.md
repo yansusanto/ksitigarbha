@@ -16,3 +16,5 @@ Another importance of the Great Vows of Earth Store Bodhisattva, the Ksitigarbha
 This Sutra describes the past lives of Bodhisattva Ksitigarbha, his great vow made to that effect by him and the benefit accruing from that vow.
 
 The vow is that "**if the hell is not yet empty, I vow not to become a Buddha.**"
+
+Alongside the Ksitigarbha Sutra, the [Heart Sutra](https://heartsutra.org) (Chinese: 心經; pinyin: Xīn jīng) is one of the foundational texts of Mahayana Buddhism. Its concise yet profound teaching on emptiness illuminates the wisdom at the heart of the bodhisattva path.
